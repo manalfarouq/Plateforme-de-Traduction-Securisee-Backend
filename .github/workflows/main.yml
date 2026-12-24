@@ -13,7 +13,8 @@ jobs:
     
     # Variables d'environnement pour les tests
     env:
-      SK: ekchvidkoiis693jkclploocdnjsof802mdjcjvhfis_test
+      # Valeurs jetables, propres à la CI
+      SK: ci-only-not-a-real-secret-0000000000
       ALG: HS256
       HF_TOKEN: test_hf_token_for_ci
       ACCESS_TOKEN_EXPIRE_MINUTES: 60
